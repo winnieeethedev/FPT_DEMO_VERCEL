@@ -1,0 +1,64 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.component-footer {
+  .f-content {
+    padding: 15px 0;
+    max-width: 768px;
+    .rich-text-content, p {
+      color: #191919;
+      font-family: var(--quasimoda);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 20px;
+    }
+  }
+
+  .bottom-menu {
+    ul {
+      padding-left: 0 !important;
+      flex-direction: row;
+      li a {
+        color: #191919;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px; /* 168.75% */
+        text-decoration-line: underline;
+        text-decoration-style: solid;
+        text-decoration-skip-ink: auto;
+        text-decoration-thickness: auto;
+        text-underline-offset: auto;
+        text-decoration: underline;
+
+        &:hover {
+          text-decoration: none;
+        }
+      }
+    }
+  }
+
+  @media (max-width: $max-tablet) {
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    text-align: center;
+    img {
+      margin: auto;
+    }
+
+    .bottom-menu ul {
+      flex-direction: column;
+    }
+  }
+
+  @media (max-width: $max-mobile) {
+    align-items: center;
+    .bottom-menu ul {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}

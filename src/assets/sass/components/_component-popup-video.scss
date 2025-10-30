@@ -1,0 +1,93 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.video-modal {
+  z-index: 1050; // Lower than PasswordLayer (9999)
+  .modal-content {
+    border-radius: 8px;
+    background-color: #fff;
+
+
+    .modal-header{
+      border-bottom: none;
+      padding: 0 24px 0 0;
+
+      .close-btn {
+        padding: 0;
+        border: none;
+
+        &:hover {
+          background-color: unset;
+        }
+      }
+
+      .modal-title {
+        padding: 24px 24px 0 24px;
+        font-family: var(--fields-medium);
+        font-size: 32px;
+        font-weight: 500;
+        line-height: 41px;
+        color: #144b2d;
+      }
+    }
+
+    
+
+    .modal-dialog {
+      max-width: 950px;
+    }
+
+    .video-modal-body {
+      padding: 24px;
+
+      .video-container {
+        flex-shrink: 0;
+        position: relative;
+        width: 100%;
+        aspect-ratio: 900/506;
+        border-radius: 16px;
+        overflow: hidden;
+
+        .video-iframe {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+}
+
+// Responsive styles
+@media (max-width: $max-tablet) {
+  .video-modal {
+    .modal-dialog {
+      max-width: 95%;
+      margin: 10px auto;
+    }
+  }
+}
+
+@media (max-width: $max-mobile) {
+  .video-modal {
+    .modal-content .modal-header .modal-title {
+      padding: 16px 16px 0 16px;
+      font-size: 24px;
+      line-height: 38px;
+    }
+    .modal-dialog {
+      max-width: 98%;
+      margin: 5px auto;
+    }
+
+    .modal-content .video-modal-body {
+      padding: 16px;
+      .video-description {
+        padding: 15px;
+        font-size: 14px;
+      }
+    }
+  }
+}

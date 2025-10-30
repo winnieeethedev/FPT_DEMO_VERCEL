@@ -1,0 +1,200 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.what-is-obesity  {
+  width: 100%;
+  aspect-ratio: 1905 / 1210;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+
+
+  .content {
+    margin-top: 40px;
+    padding: 0 30px;
+    margin-bottom: 100px;
+
+    .text-overlay {
+      width: 100%;
+      color: #ffd23a;
+      font-family: var(--fields-medium);
+      font-size: 128px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 120%;
+    }
+
+    .content-wrapper {
+      width: 80%;
+      margin-left: 20px;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+      //aspect-ratio: 0.87;
+      overflow-y: auto;
+      height: fit-content;
+      max-height: 1000px;
+
+      .content-tittle {
+        color: #ffd23a;
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px; /* 129.167% */
+      }
+
+      p,
+      .desc-content,
+      .desc-content span {
+        color: #fff;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        line-height: 28px;
+      }
+    }
+  }
+
+  .trapezoid {
+    position: absolute;
+    bottom: 0;
+    height: 0;
+    width: 300px;
+    border-bottom: 50px solid #c6dcd8;
+    border-right: 40px solid transparent;
+  }
+
+  @media screen and (max-width: $max-tablet) {
+      display: none;
+    }
+}
+
+.what-is-obesity-small-screen {
+  display: none;
+  position: relative;
+
+  .content {
+    background-color: #144b2d;
+    padding: 30px 20px 60px;
+    color: #FFF;
+
+    h1 {
+      color: #ffd23a;
+      font-family: var(--fields-medium);
+      font-size: 44px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 60px; 
+      margin-bottom: 25px;
+    }
+
+    .content-tittle {
+        color: #ffd23a;
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px; /* 129.167% */
+      }
+
+      .desc-content,
+      .desc-content span {
+        color: #fff;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        line-height: 28px;
+      }
+  }
+
+  .trapezoid {
+    position: absolute;
+    bottom: -1px;
+    height: 0;
+    width: 300px;
+    border-bottom: 50px solid #c6dcd8;
+    border-right: 40px solid transparent;
+  }
+  // Responsive styles
+  @media screen and (max-width: $max-tablet) {
+    display: block;
+    .content {
+      padding: 30px 20px 50px;
+    }
+  }
+
+  @media screen and (max-width: $max-mobile) {
+    display: block;
+    .content {
+      padding: 30px 20px 50px;
+    }
+    .trapezoid {
+      width: 180px;
+      border-bottom: 35px solid #c6dcd8;
+      border-right: 30px solid transparent;
+    }
+  }
+}
+
+.simple-guide {
+  .simple-guide-title {
+    color: #ffd23a;
+    font-family: var(--fields-medium);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 31px;
+  }
+  button {
+    border-radius: 12px;
+    border: 1px solid #fff0d8;
+    background: transparent;
+    color: #fff0d8;
+    text-align: center;
+    font-family: var(--quasimoda);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 27px;
+    margin-left: 20px;
+  }
+}
+
+.living-with-obesity {
+  background-color: #c6dcd8;
+  padding-bottom: 50px;
+
+  .w-wrapper {
+    max-width: 1024px;
+
+    .c-left p {
+      color: #144b2d;
+      font-family: var(--fields-medium);
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 41px;
+      margin-right: 12%;
+    }
+
+    .c-right {
+      color: #144b2d;
+      h3 {
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px; /* 129.167% */
+      }
+      p {
+        color: #144b2d;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px; /* 168.75% */
+      }
+    }
+  }
+}

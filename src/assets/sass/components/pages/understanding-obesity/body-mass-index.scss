@@ -1,0 +1,372 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+@import '~font-awesome/scss/mixins';
+@import '~font-awesome/scss/variables';
+
+.bmi-calculator {
+  background-color: #c6dcd8;
+  padding: 0 20px 50px;
+
+  .top-content {
+    padding: 40px 0;
+    
+    h3 {
+      font-family: var(--fields-medium);
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 31px;
+      color: #144b2d;
+    }
+
+    p {
+      color: #191919;
+      font-family: var(--quasimoda);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 27px;
+      margin-bottom: 20px;
+    }
+  }
+  .w-wrapper {
+    width: 70%;
+
+    .f-wrapper {
+      background: #144b2d;
+      position: relative;
+      max-width: 992px;
+      margin: auto;
+
+      .guide-text {
+        color: #fff;
+        font-family: var(--quasimoda);
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 23px;
+      }
+
+      .f-header {
+        color: #fff;
+        text-align: center;
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px;
+        text-transform: uppercase;
+      }
+
+      .line {
+        color: #fff;
+        margin: 0 24px;
+      }
+
+      .controls {
+        color: #fff;
+
+        .f-left {
+          padding: 30px 70px;
+
+          .modal-text {
+            color: #A6F7CB;
+            font-family: var(--quasimoda);
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 27px;
+            cursor: pointer;
+            text-decoration: underline;
+            text-align: left,
+          }
+        }
+
+        label {
+          color: #fff;
+          font-family: var(--quasimoda);
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 27px;
+          margin-bottom: 5px;
+        }
+
+        input,
+        button {
+          color: #144b2d;
+          border-radius: 12px;
+          border: 2px solid #c6c6c6;
+          background: #fff;
+          height: 44px;
+        }
+
+        button {
+          background: linear-gradient(105deg, rgba(0, 0, 0, 0) 4.68%, #ffd23a 4.68%),
+            linear-gradient(285deg, rgba(0, 0, 0, 0) 4.01%, #ffd23a 4.01%);
+          color: #144b2d;
+          font-family: var(--quasimoda);
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 27px; /* 168.75% */
+          color: #144b2d;
+          border: none;
+          transition: all 0.3s ease;
+
+          &:hover {
+            color: #fff;
+            cursor: pointer;
+          }
+        }
+
+        .f-right {
+          p {
+            color: #fff;
+            font-family: var(--quasimoda);
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 27px;
+          }
+          .result .bmi-result {
+            font-size: 64px;
+            color: #ffd23a;
+            line-height: 100%;
+            font-weight: bold;
+          }
+          .bmi-result-message {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 16px 20px;
+            border-radius: 10px;
+            margin-top: 16px;
+
+            &.good {
+              background: #e9f9ef;
+            }
+            &.warning {
+              background: #fff6d9;
+            }
+            &.error {
+              background: #fde7e9;
+            }
+
+            .icon {
+              flex-shrink: 0;
+              line-height: 0;
+            }
+            .content {
+              color: #191919;
+              .value {
+                color: #144b2d;
+                font-weight: 700;
+                margin-bottom: 4px;
+              }
+              p {
+                color: #191919;
+                margin: 0;
+              }
+            }
+          }
+
+          .result {
+            .mbg-warning {
+              background-color: #FFF7D7;
+            }
+            .mbg-error {
+              background-color: #FCE3E5;
+            }
+            .mbg-good {
+              background-color: #E1F8E8;
+            }
+
+            .icon-good,
+            .icon-warning,
+            .icon-error {
+              display: inline-block;
+              width: 20px;
+              height: 20px;
+              background-repeat: no-repeat;
+              background-position: center;
+              background-size: contain;
+              margin-right: 12px;
+              flex-shrink: 0;
+            }
+            .icon-good {
+              background-image: url('/images/svg/good.svg');
+            }
+            .icon-warning {
+              background-image: url('/images/svg/warning.svg');
+            }
+            .icon-error {
+              background-image: url('/images/svg/error.svg');
+            }
+          }
+        }
+      }
+
+      // Add the cut corner effect
+      &:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 0 0 30px 45px;
+        border-color: transparent transparent #c6dcd8 transparent;
+        transition: all 0.3s ease;
+        transform: rotate(180deg);
+      }
+
+      &:after {
+        content: '';
+        position: absolute;
+        bottom: 0px;
+        right: 0;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 0 0 30px 45px;
+        border-color: transparent transparent #c6dcd8 transparent;
+        transition: all 0.3s ease;
+        transform: rotate(-0deg);
+      }
+    }
+
+    .c-right {
+      h3 {
+        color: #144b2d;
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px; /* 129.167% */
+      }
+
+      .bmi-detail {
+        color: #144b2d;
+        h4 {
+          font-family: var(--quasimoda-medium);
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 800;
+          line-height: 27px; /* 168.75% */
+        }
+        hr {
+          border-top: 3px solid #144b2d;
+          opacity: 1;
+        }
+
+        p {
+          
+          font-family: var(--quasimoda-medium);
+          font-size: 16px;
+          font-style: normal;
+          line-height: 27px;
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    @media (max-width: $max-tablet) {
+      width: 100%;
+
+      .f-wrapper {
+        padding: 0 20px;
+        width: 100%;
+        margin: auto;
+
+        .controls {
+          .f-left,
+          .f-right {
+            padding: 20px 20px;
+          }
+
+          .f-right .result .bmi-result {
+            font-size: 60px;
+          }
+        }
+      }
+    }
+
+    @media (max-width: $max-mobile) {
+      width: 100%;
+
+      .f-wrapper {
+        .controls {
+          flex-direction: column;
+
+          .f-left,
+          .f-right {
+            width: 100%;
+            padding: 20px 20px;
+          }
+
+          .f-right .result .bmi-result {
+            font-size: 60px;
+            min-height: 100px;
+          }
+        }
+      }
+    }
+  }
+
+  .more-concerned {
+    h3 {
+      color: #144b2d;
+      font-family: var(--fields-medium);
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 31px;
+      text-align: center;
+    }
+  }
+
+  .bmi-description {
+    width: 35%;
+    margin: 0 auto;
+    padding: 50px 0px;
+    
+    @media (max-width: $max-tablet) {
+      width: 70%;
+      padding: 40px 0;
+      .c-left {
+        display: none;
+      }
+
+      .c-right {
+        margin: 0;
+      }
+    }
+    
+    @media (max-width: $max-mobile) {
+      width: 70%;
+      padding: 30px 0;
+      .c-left {
+        display: none;
+      }
+
+      .c-right {
+        margin: 0;
+      }
+    }
+  }
+
+  p {
+    color: #1a1919;
+    font-family: var(--quasimoda);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 27px; /* 168.75% */
+  }
+
+  @media (max-width: $max-tablet) {
+    padding: unset;
+  }
+}

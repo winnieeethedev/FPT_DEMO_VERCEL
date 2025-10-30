@@ -1,0 +1,108 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.component-expert-perspective {
+  background-color: #e4ebf1;
+  .q-container {
+    max-width: $max-desktop;
+
+    .c-left {
+      width: 50%;
+
+      h1 {
+        color: #0f3a85;
+        font-family: var(--fields-medium);
+        font-size: 64px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 84px; /* 131.25% */
+      }
+    }
+
+    .c-right {
+      .p1 {
+        padding: 20px;
+        
+      }
+
+      .p2 {
+        background: linear-gradient(237deg, rgba(0, 0, 0, 0.00) 2.46%, #99BFE5 2.46%), linear-gradient(57deg, rgba(0, 0, 0, 0.00) 2.11%, #99BFE5 2.11%);
+        margin-right: 40px;
+        padding: 20px;
+        margin-left: 20px;
+      }
+
+      .p1, .p2 {
+        max-width: 466px;
+        color: #191919;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px; /* 168.75% */
+      }
+    }
+
+    .b-content {
+      h3 {
+        margin: 50px 0;
+        color: #191919;
+        text-align: center;
+        font-family: var(--fields-medium);
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 41px; /* 128.125% */
+      }
+    }
+  }
+
+  @media (max-width: $max-tablet) {
+    padding-top: 40px;
+  }
+
+  @media (max-width: $max-mobile) {
+    .q-container {
+      flex-direction: column;
+      .c-left {
+        width: 100%;
+        margin: 20px 0 0;
+        text-align: center;
+
+        h1 {
+          font-size: 32px;
+          line-height: 42px; /* 131.25% */
+        }
+
+        img {
+          display: none;
+        }
+      }
+
+      .c-right {
+        width: 100%;
+        margin-bottom: 20px;
+        .p1, .p2 {
+          max-width: 100%;
+          padding: 0;
+          margin: 0;
+        }
+
+        .p1 {
+          margin-bottom:20px;
+        }
+        .p2 {
+          padding: 10px;
+        }
+      }
+
+      .b-content {
+        h3 {
+          margin: 20px 0;
+          font-size: 24px;
+          line-height: 32px; /* 133.333% */
+        }
+      }
+    }
+  }
+}

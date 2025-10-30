@@ -1,0 +1,95 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.component-obesity-impact-life {
+  background-color: #99bfe5;
+
+  .first-wrapper {
+    .c-left {
+      p {
+        color: #0f3a85;
+        font-family: var(--fields-medium);
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 41px;
+        margin-right: 12%;
+      }
+
+      .man-with-bg {
+        height: 600px;
+        width: 100%;
+        background-image: url('/images/man-yellow.png');
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        margin-left: 15%;
+      }
+    }
+
+    .c-right {
+      width: 50%;
+      p {
+        color: #191919;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px; /* 168.75% */
+        width: 60%;
+      }
+
+      h2 {
+        color: #191919;
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px; /* 129.167% */
+        width: 60%;
+      }
+    }
+  }
+
+  .second-wrapper {
+    .reference-input {
+      margin: 0 25%;
+      width: 50%;
+      position: relative;
+
+      input {
+        width: 100%;
+        padding: 23px;
+        padding-right: 63px; /* Space for the icon */
+        border-top: 1px solid #C5C5C5;
+        border-bottom: 1px solid #C5C5C5;
+        background: #FFF;
+        color: #191919;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px; /* 168.75% */
+        &.focus {
+          border: none;
+          outline: none;
+        }
+      }
+
+      .plus-icon {
+        position: absolute;
+        top: 50%;
+        right: 10px;
+        transform: translateY(-50%);
+        width: 28px;
+        height: 28px;
+        background-image: url('/images/svg/plus-icon.svg');
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+        pointer-events: none;
+        cursor: pointer;
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.calculators {
+  background-color: #c6dcd8;
+  padding: 0 20px 50px;
+
+  p {
+    color: #1a1919;
+    font-family: var(--quasimoda);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 27px; /* 168.75% */
+  }
+}
+
+.calculators {
+  .top-title {
+    font-family: var(--fields-medium);
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 41px;
+    color: #144B2D;
+  }
+
+  .bmi-tabs {
+    position: relative;
+    border-bottom: none; // remove bootstrap default
+
+    .nav-link {
+      background: transparent;
+      border: none;
+      padding: 8px 16px 14px; // leave space for underline
+      font-family: var(--quasimoda);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 24px;
+      position: relative;
+      margin-bottom: 0;
+      white-space: nowrap !important;
+      color: #5E5E5E;
+
+      &:after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        bottom: -1px;
+        transform: translateX(-50%);
+        width: 160px; // centered thick line width
+        max-width: 100%;
+        height: 2px;
+        background: transparent; // hidden by default
+        border-radius: 2px;
+      }
+
+      &.active,
+      &.active:hover {
+        color: #204D4C;
+        background: transparent;
+      }
+
+      &.active:after {
+        background: #144b2d; // dark green thick underline
+      }
+    }
+
+    .nav-item {
+      
+      line-height: 24px;
+
+      
+    }
+  }
+
+  .tab-content {
+    border-top: 1px solid #a6a6a6;
+    padding-top: 8px;
+    color: unset;
+  }
+}

@@ -1,0 +1,43 @@
+@import "@sass/abstracts/vars";
+@import "@sass/abstracts/mixins";
+
+.component-more-about {
+  background: url('/images/more_about.png') no-repeat bottom;
+  background-size: contain;
+  background-color: #C6DCD8;
+  padding-bottom: 145px;
+
+  .c-left p {
+    color: #144B2D;
+    font-family: var(--fields-medium);
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 41px;
+    margin-right: 12%;
+  }
+
+  .c-right {
+    width: 60%;
+    p {
+      color: #191919;
+      font-family: var(--quasimoda);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 27px; /* 168.75% */
+      margin-bottom: 20px;
+      width: 60%;
+    }
+
+    button {
+      color: #FFF;
+      text-align: center;
+      font-family: var(--quasimoda);
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 23px; /* 127.778% */
+    }
+  }
+}

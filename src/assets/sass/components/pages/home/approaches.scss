@@ -1,0 +1,129 @@
+@import '@sass/abstracts/vars';
+@import '@sass/abstracts/mixins';
+
+.component-approaches,
+.component-two-column-content {
+  .c-left {
+    p {
+      font-family: var(--fields-medium);
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 41px;
+      margin-right: 12%;
+    }
+
+    .man-with-bg {
+      height: 600px;
+      width: 100%;
+      margin-left: 15%;
+    }
+
+    .v1 {
+      width: 335px;
+      text-align: left;
+      margin-left: auto;
+    }
+
+    .v2 {
+      width: 410px;
+      text-align: left;
+      margin-left: auto;
+    }
+  }
+
+  .c-right {
+    width: 60%;
+    .content {
+      p {
+        color: #191919;
+        font-family: var(--quasimoda);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 27px; /* 168.75% */
+        margin-bottom: 20px;
+        width: 70%;
+      }
+
+      h2 {
+        color: #191919;
+        font-family: var(--fields-medium);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 31px; /* 129.167% */
+        width: 70%;
+        margin-bottom: 25px;
+      }
+    }
+
+    button {
+      color: #fff;
+      text-align: center;
+      font-family: var(--quasimoda);
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 23px; /* 127.778% */
+    }
+  }
+
+  @media (max-width: $max-tablet) {
+    padding: 40px 20px;
+    .c-left {
+      .v1 {
+        width: 235px;
+      }
+
+      .v2 {
+        width: 260px;
+      }
+    }
+  }
+
+  @media (max-width: $max-mobile) {
+    padding: 40px 20px;
+    flex-direction: column;
+    .c-left {
+      .v1,
+      .v2 {
+        width: 100%;
+        text-align: left;
+      }
+
+      p {
+        text-align: left;
+        font-size: 32px;
+        line-height: 41px;
+        margin-right: 0;
+        margin-bottom: 20px;
+      }
+
+      .man-with-bg {
+        height: 300px;
+        margin-left: 0;
+      }
+    }
+
+    .c-right {
+      width: 100%;
+      .content {
+        p,
+        h2 {
+          width: 100%;
+        }
+
+        h2 {
+          font-size: 20px;
+          line-height: 26px;
+        }
+      }
+
+      button {
+        font-size: 16px;
+        line-height: 20px;
+      }
+    }
+  }
+}
